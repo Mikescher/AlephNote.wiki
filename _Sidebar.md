@@ -6,6 +6,7 @@
 
 **Manual**
 * [[Initial set up]]
+* [[Syntax Highlighting and more|Syntax Highlighting]]
 * [[Hotkeys]]
 * [[Themeing]]
 
