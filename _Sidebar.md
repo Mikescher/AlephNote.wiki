@@ -8,7 +8,6 @@
 * [[Initial set up]]
 * [[Hotkeys]]
 * [[Themeing]]
-* [[Initial set up]]
 
 **Special features**
 * [[History with git]]
