@@ -3,6 +3,7 @@ In the settings you can change the theme of AlpehNote's main window.
 A few themes are available by default, but you can always add new themes by copying their files in the *themes/* folder.
 
 **Never** delete or change the file "default.xml" otherwise no themes (not even the default one) can be loaded.
+Also be aware that only the main window is themed, settings and other dialogs are (for now) display in your OS standard design.
 
 The default themes are:
 
