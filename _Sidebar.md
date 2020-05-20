@@ -19,3 +19,8 @@
 
 * [[Theme editor]]
 * [[Plugin development]]
+
+
+**Other**
+
+* [[Problem with assembly loading/initialization]]
