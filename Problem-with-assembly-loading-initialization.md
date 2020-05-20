@@ -4,5 +4,7 @@ If you do the extraction first you have to do the unblocking on every single dll
 
 In such case the app can either not start at all, or start with errors that look like this:
 ~~~
-System.IO.FileLoadException: Could not load file or assembly 'xxx, Version=x.x.x.x, Culture=neutral, PublicKeyToken=null' or one of its dependencies. Operation is not supported. 
+System.IO.FileLoadException: 
+Could not load file or assembly 'xxx' or one of its dependencies. 
+Operation is not supported. 
 ~~~
